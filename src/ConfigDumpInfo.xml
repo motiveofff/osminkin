@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="AccumulationRegister.КонтрольныеСобытия" id="6a84ccda-ae33-5bbc-a5e2-81975b76baba" configVersion="efc78f9383157a4f9a1c91640cff972b00000000">
+			<Metadata name="AccumulationRegister.КонтрольныеСобытия.Dimension.ВидСобытия" id="753f164f-87fb-5f36-95d5-eb39f2c36e22"/>
+			<Metadata name="AccumulationRegister.КонтрольныеСобытия.Dimension.Сотрудник" id="c7624ae3-b8ef-5581-b287-fec37d31be79"/>
+			<Metadata name="AccumulationRegister.КонтрольныеСобытия.Resource.Количество" id="e4262d65-0caa-54e4-9492-70d66c969457"/>
+			<Metadata name="AccumulationRegister.КонтрольныеСобытия.Dimension.ВидИнструктажа" id="ff0880c4-ea1d-5060-9c00-a0de0a51247a"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.Назначения" id="a679132e-891a-5939-a4e7-92f3e453d8e0" configVersion="079f5c40d5339644b3697fbb53b047af00000000">
+			<Metadata name="AccumulationRegister.Назначения.Dimension.Сотрудник" id="453a3ecd-cf54-5c35-8c04-88d5296647a1"/>
+			<Metadata name="AccumulationRegister.Назначения.Resource.Количество" id="a2227e78-4452-52bc-8a83-df0a9d0d5943"/>
+			<Metadata name="AccumulationRegister.Назначения.Dimension.ВидИнструктажа" id="c4788de4-172f-5a12-b53c-1af62e8de534"/>
+		</Metadata>
+		<Metadata name="AccumulationRegister.ПроведенныеИнструктажи" id="4de45342-d122-501e-8a92-b98b12eae556" configVersion="fdf00d1bffac9a42866a1c2b672487ca00000000">
+			<Metadata name="AccumulationRegister.ПроведенныеИнструктажи.Dimension.Сотрудник" id="224d0aaf-2de7-542a-aa70-ac9d75c2cc60"/>
+			<Metadata name="AccumulationRegister.ПроведенныеИнструктажи.Resource.Количество" id="39af3817-ce00-5375-903e-9d1ebbe32014"/>
+			<Metadata name="AccumulationRegister.ПроведенныеИнструктажи.Dimension.ВидИнструктажа" id="50c06f18-92d7-5979-911f-87c28fad4abe"/>
+			<Metadata name="AccumulationRegister.ПроведенныеИнструктажи.Dimension.Результат" id="53e10d65-42f1-5eda-9120-6d3b55efcb00"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.КонтрольПросрочки" id="1577adf3-5f61-5062-bac3-085aba2d3b98" configVersion="157f8b1e2feb024499feed8696eef18b00000000">
+			<Metadata name="BusinessProcess.КонтрольПросрочки.Attribute.Сотрудник" id="554d3a59-0f33-584f-b94c-737cf3f9f650"/>
+			<Metadata name="BusinessProcess.КонтрольПросрочки.Attribute.ВидИнструктажа" id="6c80d35a-942f-5755-8926-a8878ef4b8e4"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.КонтрольПросрочки.Flowchart" id="1577adf3-5f61-5062-bac3-085aba2d3b98.7" configVersion="4bb0cd76cbd8ae40af3515eb1f63b11c00000000"/>
+		<Metadata name="BusinessProcess.ПодготовкаИнструктажа" id="372c81a1-3772-5ee8-a4dd-bc47c976c4cc" configVersion="e78fce92ffa1634287b58334ef715ebd00000000">
+			<Metadata name="BusinessProcess.ПодготовкаИнструктажа.Attribute.ВидИнструктажа" id="352f9258-81f0-5ed5-9e6e-2e18369c6374"/>
+			<Metadata name="BusinessProcess.ПодготовкаИнструктажа.Attribute.Сотрудник" id="5ce45b14-f181-5bdd-ac97-e2eae0f55e49"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ПодготовкаИнструктажа.Flowchart" id="372c81a1-3772-5ee8-a4dd-bc47c976c4cc.7" configVersion="a5d136b21897ee49a06b9f188bf4805c00000000"/>
+		<Metadata name="Catalog.ВидыИнструктажей" id="7c1c9865-7991-503e-9f70-e9c8d6895821" configVersion="bec158f8c5f14f42b84889a2a12343f300000000">
+			<Metadata name="Catalog.ВидыИнструктажей.Attribute.Инструкция" id="0bd57eff-47d0-58a1-8a88-3ca777d87880"/>
+			<Metadata name="Catalog.ВидыИнструктажей.Attribute.Направление" id="20a38557-e569-588e-905d-8c1a66df6b2a"/>
+			<Metadata name="Catalog.ВидыИнструктажей.Attribute.ПериодДней" id="de928897-9d0d-5b5d-8ecf-0d024a51c73d"/>
+		</Metadata>
+		<Metadata name="Catalog.Должности" id="e222e4c4-f933-5cf0-9725-e7e5703896f0" configVersion="6929a9c8a959aa489e2dc435c8742acc00000000">
+			<Metadata name="Catalog.Должности.Attribute.Описание" id="9aefbf9b-e224-597f-8993-7e7bc1abd4b6"/>
+		</Metadata>
+		<Metadata name="Catalog.Инструкторы" id="f1832be1-db9b-5648-a752-a0b470c7f00b" configVersion="7b61d994b923d249b61e1c43b06c9d4b00000000">
+			<Metadata name="Catalog.Инструкторы.Attribute.СрокПолномочий" id="e37fc988-92dd-5271-b9f7-a299fd87b816"/>
+			<Metadata name="Catalog.Инструкторы.Attribute.Сотрудник" id="e7064ffe-0b22-52a7-9bdb-d23d238a1ef8"/>
+		</Metadata>
+		<Metadata name="Catalog.Инструкции" id="c3466822-5d1f-5379-85d6-01238fb0ee87" configVersion="1eee198bee54e3458285a6bca117da2700000000">
+			<Metadata name="Catalog.Инструкции.Attribute.ДействуетС" id="c834889b-fbd9-5b51-b00e-f465286cbf21"/>
+			<Metadata name="Catalog.Инструкции.Attribute.НомерРедакции" id="eb79d819-da36-55c0-9f68-dca3dd23ee1f"/>
+		</Metadata>
+		<Metadata name="Catalog.МерыУстранения" id="a84e4d0a-12fd-582f-9128-bf71db809e6e" configVersion="f0421536ec539d4884d6b785f869409c00000000">
+			<Metadata name="Catalog.МерыУстранения.Attribute.Описание" id="0f6fcd0a-eb6b-50c6-aa96-b87459f07bfb"/>
+		</Metadata>
+		<Metadata name="Catalog.Оборудование" id="bf1b8e78-c967-5da6-85a3-4dae4000fe44" configVersion="fa09a233ffa1d54d9c185d46f8ae24c600000000">
+			<Metadata name="Catalog.Оборудование.Attribute.ИнвентарныйНомер" id="8d57e4a8-c5ff-5412-aeb0-2ee05c98129f"/>
+			<Metadata name="Catalog.Оборудование.Attribute.РабочееМесто" id="f7d4b269-7779-5d17-8269-010236c4f1af"/>
+		</Metadata>
+		<Metadata name="Catalog.Организации" id="124d3219-366b-5f2d-b14f-00647d7fd717" configVersion="a97948b2af5def459660a476a575c50100000000">
+			<Metadata name="Catalog.Организации.Attribute.Описание" id="342f9284-b43d-50c9-978c-a45504e035f6"/>
+		</Metadata>
+		<Metadata name="Catalog.Площадки" id="afabcb07-2eff-590f-b152-6c063ce31a22" configVersion="c7e8d129556a8c49818d38455bba45b600000000">
+			<Metadata name="Catalog.Площадки.Attribute.Подразделение" id="9f3c0447-3fcb-5482-bacb-c91878230b04"/>
+			<Metadata name="Catalog.Площадки.Attribute.Адрес" id="c1f425cb-1e82-5967-9f45-e23efe4bdeea"/>
+		</Metadata>
+		<Metadata name="Catalog.Подразделения" id="50945703-1847-53ea-a16a-8579d7a01683" configVersion="e1ca4d8ca7b7314e8504cd8546d235bc00000000">
+			<Metadata name="Catalog.Подразделения.Attribute.Организация" id="28d402af-da15-5cc7-93f0-b2cd035092e3"/>
+		</Metadata>
+		<Metadata name="Catalog.ПричиныОтсутствия" id="dff4147c-d460-5c3e-8b33-bfa06ff795e1" configVersion="243dcaca7b41e14384af6c70fa1eae2f00000000">
+			<Metadata name="Catalog.ПричиныОтсутствия.Attribute.Описание" id="67bf52fb-c728-53f1-882e-f5a584b1f647"/>
+		</Metadata>
+		<Metadata name="Catalog.ПричиныПереноса" id="95d57a01-3d75-5013-9b93-ce116791b30f" configVersion="ac72d9bb23d830448433fcabc8f1974b00000000">
+			<Metadata name="Catalog.ПричиныПереноса.Attribute.Описание" id="0b931db8-f606-5b98-b744-c9914c145baf"/>
+		</Metadata>
+		<Metadata name="Catalog.Программы" id="93b5af82-301d-5a3f-9ab7-ad6a7b464987" configVersion="ab542b438741c84dbab66fababc2a5b300000000">
+			<Metadata name="Catalog.Программы.Attribute.ВидИнструктажа" id="41bb3997-2b15-5a1b-85f5-d9d4d44ddf0b"/>
+			<Metadata name="Catalog.Программы.Attribute.Описание" id="d82f4520-9062-5621-b4b5-54c654c51c74"/>
+		</Metadata>
+		<Metadata name="Catalog.РабочиеМеста" id="3d0d3b4f-5223-5dd5-961b-54c9b34b6860" configVersion="536ed7330325144d90353257c29c7c7900000000">
+			<Metadata name="Catalog.РабочиеМеста.Attribute.Площадка" id="513f59f7-1398-5a0b-ad62-c48f773a2d3e"/>
+			<Metadata name="Catalog.РабочиеМеста.Attribute.Должность" id="d20c04c9-aab2-51ba-9ea6-25133ecf3a42"/>
+		</Metadata>
+		<Metadata name="Catalog.Сотрудники" id="648ab81a-a36b-5ea4-ab26-52eaf5b9019f" configVersion="b24c3d2d669b18489b32391303aec6c400000000">
+			<Metadata name="Catalog.Сотрудники.Attribute.Подразделение" id="32b53689-1fd7-5661-8869-9d252c7f2f95"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Должность" id="75cb00c0-3c00-5076-b6f4-4af86692ac7e"/>
+			<Metadata name="Catalog.Сотрудники.Attribute.Работает" id="790542fd-754f-53f9-af0c-29fc76852fd4"/>
+		</Metadata>
+		<Metadata name="Catalog.ТемыИнструктажа" id="d1faafa5-c481-5dd9-9089-daa9a3368e76" configVersion="4010467529310a4faa3c0f9fb2535c4600000000">
+			<Metadata name="Catalog.ТемыИнструктажа.Attribute.Программа" id="c0f98fda-0af8-5312-aa96-c063cf92258b"/>
+		</Metadata>
+		<Metadata name="CommonModule.КонтрольИнструктажей" id="094c19ac-d1dd-57ea-8d37-e1a90bfef812" configVersion="fcfff96336e1624bb550147c5db788c300000000"/>
+		<Metadata name="CommonModule.КонтрольИнструктажей.Module" id="094c19ac-d1dd-57ea-8d37-e1a90bfef812.0" configVersion="b12ae27e3f09bd4abe46f8bf086d300900000000"/>
+		<Metadata name="Configuration.ОсминкинПавелСергеевич_1" id="c4818289-a3d3-4fab-bb7b-a18ae7f576a1" configVersion="323a6de675fc7548bf2ac83cda4cf54700000000"/>
+		<Metadata name="Configuration.ОсминкинПавелСергеевич_1.ManagedApplicationModule" id="32dabe6c-9c50-4408-81ca-2b9000d97cec.6" configVersion="6034fc53622c474e93cf1569202a55e400000000"/>
+		<Metadata name="Constant.ДнейДляПредупреждения" id="ec303041-a8f9-5376-a549-a30f58a6cfd5" configVersion="b3cf8ed148684548aca600390683691700000000"/>
+		<Metadata name="Constant.ЗаголовокОрганизации" id="5120bd97-ffcb-5826-bc86-dd105ad9e9bf" configVersion="24e423dcb524e149b94280cfc534f51300000000"/>
+		<Metadata name="DataProcessor.РабочееМестоКонтроля" id="bdb1397f-a0fc-5fcb-80fa-2854bf662b38" configVersion="57847c1c794cbb4c8b2f4808f2e2a9ec00000000"/>
+		<Metadata name="DataProcessor.РабочееМестоКонтроля.Form.ОсновнаяФорма" id="a2c6cf36-c68c-5fe3-b34e-d45fccab3184" configVersion="7d9eda2a077d6641a166652391c758be00000000"/>
+		<Metadata name="DataProcessor.РабочееМестоКонтроля.Form.ОсновнаяФорма.Form" id="a2c6cf36-c68c-5fe3-b34e-d45fccab3184.0" configVersion="057a490c8a75464b945121bf549603b100000000"/>
+		<Metadata name="Document.ВозобновлениеРабот" id="0a00313b-7cd4-5746-8f5f-5d515fbbd6b9" configVersion="b4665858a0c75842bf2e0fa67ac509ca00000000">
+			<Metadata name="Document.ВозобновлениеРабот.Attribute.Сотрудник" id="3a24005e-a698-5eb1-a354-506adf0a5f13"/>
+			<Metadata name="Document.ВозобновлениеРабот.Attribute.Основание" id="5d909f35-0c65-5407-a7d0-6c5fec21c6ea"/>
+			<Metadata name="Document.ВозобновлениеРабот.Attribute.Комментарий" id="b0221814-755e-559d-99ef-33dfa9b5b8a8"/>
+			<Metadata name="Document.ВозобновлениеРабот.Attribute.ВидИнструктажа" id="d50c6199-cde5-5ffd-8397-259244c2c2a5"/>
+		</Metadata>
+		<Metadata name="Document.ВозобновлениеРабот.ObjectModule" id="0a00313b-7cd4-5746-8f5f-5d515fbbd6b9.0" configVersion="787e86faf814ff46888452c9a59ff1bc00000000"/>
+		<Metadata name="Document.ИнструктажПоТехникеБезопасности" id="2fcef85c-818d-59b5-a83c-d2de0097af67" configVersion="dbb16588df0740459648a0712716787000000000">
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.Программа" id="3176faac-1e87-5ecd-a887-040827146fa8"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.Сотрудник" id="442078e7-d181-5e52-b47d-4cb33e99f6ee"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.Инструктор" id="4efb1469-3355-5d7a-9cdd-5602eb56621b"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.ВидИнструктажа" id="8493f5c4-fae0-5948-9eff-5f5be3a008a8"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.НомерПротокола" id="8dedc47d-1b86-5df1-b014-ee688810c600"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.Результат" id="967c35fc-0d62-5e7a-9e97-5279be550c76"/>
+			<Metadata name="Document.ИнструктажПоТехникеБезопасности.Attribute.Комментарий" id="dcb2855d-8a24-5097-aa68-130ee8abd12e"/>
+		</Metadata>
+		<Metadata name="Document.ИнструктажПоТехникеБезопасности.ObjectModule" id="2fcef85c-818d-59b5-a83c-d2de0097af67.0" configVersion="77e5c6c7fa1e1a49bd982708351848da00000000"/>
+		<Metadata name="Document.ИнструктажПоЭлектробезопасности" id="5d334010-582f-58cc-a531-ced57c08f5f4" configVersion="43a59389e6fe8749aed1e72d6b0e0c0700000000">
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.Сотрудник" id="136d879b-0b2d-5bed-abb5-063ae341848d"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.Комментарий" id="5ba80a34-bd11-5399-b17c-b1fa26d8dd4b"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.НомерПротокола" id="633bf2a6-8b73-519d-b7ad-a5cf496d5f09"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.Инструктор" id="748c9a76-cb7a-540f-840c-1588b266c920"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.Результат" id="77c6a8f4-ae28-5b79-85d9-97aa620b8a15"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.Программа" id="80cfa6e1-57c1-5a43-935a-b6cab5fc1339"/>
+			<Metadata name="Document.ИнструктажПоЭлектробезопасности.Attribute.ВидИнструктажа" id="b8eb2a7f-f5b0-51f2-917d-8d685eca7aad"/>
+		</Metadata>
+		<Metadata name="Document.ИнструктажПоЭлектробезопасности.ObjectModule" id="5d334010-582f-58cc-a531-ced57c08f5f4.0" configVersion="2e897d503e8d5948a0d1da5995d2552200000000"/>
+		<Metadata name="Document.КорректирующееМероприятие" id="f367d81e-afb3-581b-bfd7-b7fbe32b5165" configVersion="d740691a40bf434c95fdbc112118674000000000">
+			<Metadata name="Document.КорректирующееМероприятие.Attribute.ДатаИсполнения" id="52ab7daf-ab60-5acf-bb79-70758966a540"/>
+			<Metadata name="Document.КорректирующееМероприятие.Attribute.Сотрудник" id="590ca26a-2740-57e0-a382-ad9167687520"/>
+			<Metadata name="Document.КорректирующееМероприятие.Attribute.Комментарий" id="8b1238fc-43ef-58eb-983a-b298edbad94d"/>
+			<Metadata name="Document.КорректирующееМероприятие.Attribute.Мера" id="a94b8757-96af-50e5-a416-dd4ddf76973b"/>
+			<Metadata name="Document.КорректирующееМероприятие.Attribute.ВидИнструктажа" id="db2abb10-ce91-576c-91d8-2cf2792649b5"/>
+		</Metadata>
+		<Metadata name="Document.КорректирующееМероприятие.ObjectModule" id="f367d81e-afb3-581b-bfd7-b7fbe32b5165.0" configVersion="279bbcd8508e1944a6de22db56f3ca0a00000000"/>
+		<Metadata name="Document.НазначениеИнструктажа" id="1e8f5c6e-10dc-5567-9c55-2a6cb992130a" configVersion="d3fd386602f6fb418f55aa5352b5ebf100000000">
+			<Metadata name="Document.НазначениеИнструктажа.Attribute.ПериодДней" id="362c51fd-7fc5-5723-b67c-cafe4153b4f2"/>
+			<Metadata name="Document.НазначениеИнструктажа.Attribute.Комментарий" id="5c3b701f-5479-5f06-97da-f6adc479281d"/>
+			<Metadata name="Document.НазначениеИнструктажа.Attribute.Сотрудник" id="9f72d6cf-bb03-59b0-afb1-d91b97fd49cf"/>
+			<Metadata name="Document.НазначениеИнструктажа.Attribute.ВидИнструктажа" id="e0060af2-f3a1-5e16-870f-a1757c4b390f"/>
+			<Metadata name="Document.НазначениеИнструктажа.Attribute.Срок" id="faf9ab86-4c18-5513-94c1-6206a196de76"/>
+		</Metadata>
+		<Metadata name="Document.НазначениеИнструктажа.ObjectModule" id="1e8f5c6e-10dc-5567-9c55-2a6cb992130a.0" configVersion="b55e9c549ac10b4e896221ccc60794de00000000"/>
+		<Metadata name="Document.ОтстранениеОтРабот" id="6984b7b8-2c51-50e0-93d3-27d7d10e848b" configVersion="14a6617fe29123458c857f486d68219600000000">
+			<Metadata name="Document.ОтстранениеОтРабот.Attribute.ВидИнструктажа" id="06bd9016-879a-5f18-afca-7dc33b4747dc"/>
+			<Metadata name="Document.ОтстранениеОтРабот.Attribute.Основание" id="07fd3400-872c-57b5-bbfc-0b67b39865ed"/>
+			<Metadata name="Document.ОтстранениеОтРабот.Attribute.Комментарий" id="917c494c-2df3-5bb5-a7ce-982a47651ae6"/>
+			<Metadata name="Document.ОтстранениеОтРабот.Attribute.Сотрудник" id="ef0f9821-6c11-5e73-a523-e413d568f4fd"/>
+		</Metadata>
+		<Metadata name="Document.ОтстранениеОтРабот.ObjectModule" id="6984b7b8-2c51-50e0-93d3-27d7d10e848b.0" configVersion="5c4cdb8b7ae7d04cb61d4096cd9c7acd00000000"/>
+		<Metadata name="Document.ПереносСрока" id="0c5f16f2-7fde-54a9-9e5e-61a0ffa6a86a" configVersion="38e1dc7806ba1c46b6a28de56d989b6100000000">
+			<Metadata name="Document.ПереносСрока.Attribute.НовыйСрок" id="14409686-c922-531e-be4b-ad783b175def"/>
+			<Metadata name="Document.ПереносСрока.Attribute.ВидИнструктажа" id="159d7fd5-e367-53ae-b00a-1d8550d0d04b"/>
+			<Metadata name="Document.ПереносСрока.Attribute.Сотрудник" id="3bb6b8c1-1e45-55d3-87db-80084ee627b4"/>
+			<Metadata name="Document.ПереносСрока.Attribute.Причина" id="48f9f223-d268-5629-a611-425ae297f502"/>
+			<Metadata name="Document.ПереносСрока.Attribute.Комментарий" id="9ee1f351-0145-5f85-a725-0eda06edf392"/>
+		</Metadata>
+		<Metadata name="Document.ПереносСрока.ObjectModule" id="0c5f16f2-7fde-54a9-9e5e-61a0ffa6a86a.0" configVersion="da7486e841676641be8fcd1976db7a5100000000"/>
+		<Metadata name="Document.ПроверкаЖурнала" id="d0909844-1ae2-5f2b-b68e-9c0d65fc4fcd" configVersion="38016f14931f7647af584b4cdf7e898200000000">
+			<Metadata name="Document.ПроверкаЖурнала.Attribute.Проверил" id="06123002-8dae-51f3-a0de-dcfc84909efd"/>
+			<Metadata name="Document.ПроверкаЖурнала.Attribute.Сотрудник" id="1eb72026-033c-5e88-a308-e6dfa5902656"/>
+			<Metadata name="Document.ПроверкаЖурнала.Attribute.ВидИнструктажа" id="9bfbfbab-b764-5a33-9a94-0c7272e41428"/>
+			<Metadata name="Document.ПроверкаЖурнала.Attribute.Комментарий" id="d3dd8419-03e0-59ec-b50f-86a543f09233"/>
+			<Metadata name="Document.ПроверкаЖурнала.Attribute.Замечания" id="f4b6b122-2c18-561d-8fac-417300d54f22"/>
+		</Metadata>
+		<Metadata name="Document.ПроверкаЖурнала.ObjectModule" id="d0909844-1ae2-5f2b-b68e-9c0d65fc4fcd.0" configVersion="70d8ab3ec2007c4f9c084ea51fbddb1900000000"/>
+		<Metadata name="Document.РегистрацияОтсутствия" id="a362d35a-631c-5032-8aa5-8c6dfeb7cb4d" configVersion="0faa7401fa124d43a7a2a61b8b4151f500000000">
+			<Metadata name="Document.РегистрацияОтсутствия.Attribute.Причина" id="46a2e9b3-f676-587b-8ba0-374fdfa2a133"/>
+			<Metadata name="Document.РегистрацияОтсутствия.Attribute.ВидИнструктажа" id="60522bd0-d91a-5f87-8935-d27033aeca6a"/>
+			<Metadata name="Document.РегистрацияОтсутствия.Attribute.Комментарий" id="ca4a3fa9-e0c0-5846-9d36-717c40e48341"/>
+			<Metadata name="Document.РегистрацияОтсутствия.Attribute.Сотрудник" id="e5f50da1-0058-52bb-8f2b-a87c2d1cb4f0"/>
+			<Metadata name="Document.РегистрацияОтсутствия.Attribute.ДатаВозвращения" id="f23bdb36-cf96-5a1e-b1c0-8f3fc7849fd6"/>
+		</Metadata>
+		<Metadata name="Document.РегистрацияОтсутствия.ObjectModule" id="a362d35a-631c-5032-8aa5-8c6dfeb7cb4d.0" configVersion="3d9cb8efc3ae884eb3a91736fe8a544300000000"/>
+		<Metadata name="Document.УведомлениеОСроке" id="d7c3ae92-6818-53a6-8fc1-9cd029cf593b" configVersion="97c8ac22bc9a4040ae31c1a2635a28eb00000000">
+			<Metadata name="Document.УведомлениеОСроке.Attribute.Канал" id="41857990-8e92-5468-a3d9-3d338b69e8eb"/>
+			<Metadata name="Document.УведомлениеОСроке.Attribute.ДатаУведомления" id="95f9e471-295c-5ede-b936-9d4abd280009"/>
+			<Metadata name="Document.УведомлениеОСроке.Attribute.ВидИнструктажа" id="aa7b8ec4-d325-5b7d-8ad2-b7a1e9a7b998"/>
+			<Metadata name="Document.УведомлениеОСроке.Attribute.Сотрудник" id="bebd1abb-34c2-5474-9c70-db83e086c649"/>
+			<Metadata name="Document.УведомлениеОСроке.Attribute.Комментарий" id="c4fa6e75-b632-5d8a-abf1-bb84d7e4e5aa"/>
+		</Metadata>
+		<Metadata name="Document.УведомлениеОСроке.ObjectModule" id="d7c3ae92-6818-53a6-8fc1-9cd029cf593b.0" configVersion="06c46b09ad53b349985604cdbb71a06f00000000"/>
+		<Metadata name="Enum.КаналыУведомления" id="28d588aa-0744-5829-a9e7-e71d09eba602" configVersion="c7bc90c664505d42b4651ba52955408900000000">
+			<Metadata name="Enum.КаналыУведомления.EnumValue.Лично" id="2ac610ca-cc13-5e44-94ce-e8c91638a93a"/>
+			<Metadata name="Enum.КаналыУведомления.EnumValue.ЭлектроннаяПочта" id="2cdb5518-19c0-56c8-a253-8a49a9a4d36a"/>
+			<Metadata name="Enum.КаналыУведомления.EnumValue.СлужебнаяЗаписка" id="95d5b066-0c4d-523e-b440-3fa68aaa85cb"/>
+		</Metadata>
+		<Metadata name="Enum.НаправленияБезопасности" id="cfa9680c-5dcb-5f5a-ac63-81686c91fbb5" configVersion="f386ab9367f3e94095354e52b888b93f00000000">
+			<Metadata name="Enum.НаправленияБезопасности.EnumValue.ТехникаБезопасности" id="3cc5c187-05dd-543b-b7af-405025b3f94f"/>
+			<Metadata name="Enum.НаправленияБезопасности.EnumValue.Электробезопасность" id="9946164f-4056-5305-a700-4bac1d02d4f2"/>
+		</Metadata>
+		<Metadata name="Enum.РезультатыИнструктажа" id="d000574f-e907-5ea3-8e69-970c7dd8cbff" configVersion="773ec9d2647bb140b42eb0c84529009500000000">
+			<Metadata name="Enum.РезультатыИнструктажа.EnumValue.Успешно" id="98bc4302-cb58-5ac5-9ebb-06777ade1690"/>
+			<Metadata name="Enum.РезультатыИнструктажа.EnumValue.НеУспешно" id="d82f5e52-b864-51c5-b2ba-359b4bbcfcc3"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ГрафикИнструктажей" id="f4968919-646b-5f18-94a1-0aec748147cf" configVersion="163e73400513884898461af00d8810bf00000000">
+			<Metadata name="InformationRegister.ГрафикИнструктажей.Dimension.Сотрудник" id="1253b5c0-2778-5d33-8752-1f12d3fd18a3"/>
+			<Metadata name="InformationRegister.ГрафикИнструктажей.Resource.Срок" id="95fe1fd4-2e14-5fa3-8522-a1dd6d95562d"/>
+			<Metadata name="InformationRegister.ГрафикИнструктажей.Resource.ПериодДней" id="a868c3da-b4fd-59fa-8b2e-f533d1dfc3f8"/>
+			<Metadata name="InformationRegister.ГрафикИнструктажей.Dimension.ВидИнструктажа" id="eb84d1af-7346-52ec-ac7e-61dc6313d836"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ЖурналИнструктажей" id="fe5c03f6-4c50-5efe-930c-2a7ddc849904" configVersion="f87a512e6ffe584b991c92a4500d5b9b00000000">
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Resource.Инструктор" id="608e41af-ab2c-5ce3-9964-7b835debfb73"/>
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Resource.НомерПротокола" id="767d6055-37f8-5989-a5a4-6866761abe35"/>
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Resource.ДатаПроведения" id="9ed7123e-8425-5c91-bc30-5ebaf7e65304"/>
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Dimension.ВидИнструктажа" id="ac12be9e-3dfc-5ba2-aed8-e0246a6c2f2f"/>
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Resource.Результат" id="ac74e48f-f4b5-5b0d-bf45-1239d030a78c"/>
+			<Metadata name="InformationRegister.ЖурналИнструктажей.Dimension.Сотрудник" id="ec504a55-9531-505d-9451-95536cbd2e5a"/>
+		</Metadata>
+		<Metadata name="InformationRegister.ПереносыСроков" id="090bfa8b-8a96-5421-b6b1-50e6bf191700" configVersion="74576e4c2c732343ae1aedae1042e3e800000000">
+			<Metadata name="InformationRegister.ПереносыСроков.Resource.НовыйСрок" id="9a72e9c1-01f9-5297-91c7-b3e3db45f547"/>
+			<Metadata name="InformationRegister.ПереносыСроков.Dimension.ВидИнструктажа" id="db2f0d9b-3e91-54ef-a284-d85d36ab1da7"/>
+			<Metadata name="InformationRegister.ПереносыСроков.Dimension.Сотрудник" id="e11b7d90-fa99-5aa5-b9f4-b405a2512bd7"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="ca013e8e-f475-41e5-9b51-5f1514fb5d85" configVersion="107d7980ef9cb74fa6d0b1944a40f4c000000000"/>
+		<Metadata name="Report.ЖурналМер" id="66e17353-371a-52db-96df-b735295738b0" configVersion="2b06dcc48b10c04dbb313ceb66ecb75200000000"/>
+		<Metadata name="Report.ЖурналМер.Form.ОсновнаяФорма" id="3ba38826-0124-5b47-b355-51fb7475490a" configVersion="b3bf19b98c84144daf8fe31eac74eea600000000"/>
+		<Metadata name="Report.ЖурналМер.Form.ОсновнаяФорма.Form" id="3ba38826-0124-5b47-b355-51fb7475490a.0" configVersion="6cdb85ac94afcb4a8df0dfcced25193700000000"/>
+		<Metadata name="Report.ЖурналПроведения" id="c722cf28-b56e-59f1-9a0f-0bf5e35a1f9c" configVersion="228f2b564ff46548b9acccc56524164900000000"/>
+		<Metadata name="Report.ЖурналПроведения.Form.ОсновнаяФорма" id="5e791837-bcc2-5428-98fe-337caf0d9a27" configVersion="ab7eacc2e0f2cb4e8c7c1e9a69811c8b00000000"/>
+		<Metadata name="Report.ЖурналПроведения.Form.ОсновнаяФорма.Form" id="5e791837-bcc2-5428-98fe-337caf0d9a27.0" configVersion="595f4b000ca01d4c8ea81ea18ab3c86300000000"/>
+		<Metadata name="Report.КонтрольПоПодразделениям" id="68c3288f-a895-5d24-a627-1fa3273df42e" configVersion="cb52a9d44014914b96bc2dce8613e36f00000000"/>
+		<Metadata name="Report.КонтрольПоПодразделениям.Form.ОсновнаяФорма" id="326557df-f3c5-5c27-aff6-09976473d8ef" configVersion="4e27b90f3d06be4984ec64a506772fe000000000"/>
+		<Metadata name="Report.КонтрольПоПодразделениям.Form.ОсновнаяФорма.Form" id="326557df-f3c5-5c27-aff6-09976473d8ef.0" configVersion="16c69a81428c5d41b7665ae4145bd0be00000000"/>
+		<Metadata name="Report.КонтрольСроков" id="68c5cfc9-3b34-5514-b875-56b6484cbd66" configVersion="1f17b86d98186f4fb4c6cec9541f386300000000"/>
+		<Metadata name="Report.КонтрольСроков.Form.ОсновнаяФорма" id="9520c611-46bb-5503-b3c5-1e472977830c" configVersion="42923ef92f55294fb4707eacbe1ddd0b00000000"/>
+		<Metadata name="Report.КонтрольСроков.Form.ОсновнаяФорма.Form" id="9520c611-46bb-5503-b3c5-1e472977830c.0" configVersion="1796fb66ac66044e8447f9a34e9c953200000000"/>
+		<Metadata name="Report.ПросроченныеИнструктажи" id="791ad2e3-aaa5-5706-970f-e1a52beb96c9" configVersion="70e370b651ccaf449d0facad7283ac3100000000"/>
+		<Metadata name="Report.ПросроченныеИнструктажи.Form.ОсновнаяФорма" id="c92703e3-387b-59ae-bef6-934fa4d6a0e3" configVersion="f0150cbbfbde814cabac02553460de2200000000"/>
+		<Metadata name="Report.ПросроченныеИнструктажи.Form.ОсновнаяФорма.Form" id="c92703e3-387b-59ae-bef6-934fa4d6a0e3.0" configVersion="5c5970dde334394f828009a45ca6aecc00000000"/>
+		<Metadata name="Role.Администратор" id="1c088ecb-7a7a-5f34-941e-c535254174f3" configVersion="7f7d65cf95fa4a4dbf090aa310ead7a400000000"/>
+		<Metadata name="Role.Администратор.Rights" id="1c088ecb-7a7a-5f34-941e-c535254174f3.0" configVersion="4423c03b0b17cd4895445a43f7084d7e00000000"/>
+		<Metadata name="Role.Наблюдатель" id="08830abf-7227-54ab-a570-92f1d8595dd3" configVersion="4666e00bc2c0e8498c78451ef7d2541200000000"/>
+		<Metadata name="Role.Наблюдатель.Rights" id="08830abf-7227-54ab-a570-92f1d8595dd3.0" configVersion="37b5147f1591554a8b057730354b87c500000000"/>
+		<Metadata name="Role.СпециалистОхраныТруда" id="901ffe67-2b4a-5299-a6ba-e7fc9733ff13" configVersion="00ea4e4cfb0dbb4e91fe76c555a61a4b00000000"/>
+		<Metadata name="Role.СпециалистОхраныТруда.Rights" id="901ffe67-2b4a-5299-a6ba-e7fc9733ff13.0" configVersion="94c4e6bc82e67b4aa85401217d293fad00000000"/>
+		<Metadata name="Subsystem.НормативыИСправочники" id="d64078d3-b962-5cbd-b0d8-1eee410e0e6e" configVersion="28b3e51dffed474fb93fe43b860cd6fd00000000"/>
+		<Metadata name="Subsystem.ОтчетыИКонтроль" id="a0956d7b-bc7e-5ac7-9067-52c1d253ef9a" configVersion="9f5ec20737b7e3468757ee06d70d7b9b00000000"/>
+		<Metadata name="Subsystem.Планирование" id="27dc79ef-10b6-5a03-a144-c15e2c6e3f2c" configVersion="20b4cdebc60f5f4b8c3d2b4d66fd73cd00000000"/>
+		<Metadata name="Subsystem.Проведение" id="cb07d42d-85c2-54b9-9556-ec3f4d1919b7" configVersion="28f054077a7ead448a055a600634f5bb00000000"/>
+		<Metadata name="Task.ЗадачиПоПросрочке" id="7a481b1d-4d5c-5812-9242-4768a8cf3c4d" configVersion="14719c1bc9b63a4d960335a741da73c400000000"/>
+		<Metadata name="Task.ЗадачиПодготовки" id="fe7e85f3-3ffa-5dfd-9a3e-95dfef8a3fad" configVersion="bd6d1798a6c4f84e8c13d36d04cb0f2200000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
